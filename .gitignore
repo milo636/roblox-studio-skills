@@ -1,0 +1,5 @@
+Practicas/ensayo-*.luau
+.env*
+.obsidian/
+.DS_Store
+node_modules/
