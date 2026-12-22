@@ -23,6 +23,8 @@ Si todavía no tenés una escena, empezá por el [mercado y el herrero](Practica
 
 ## Laboratorio de práctica
 
+- [Control de calidad del taller](Practicas/ControlTaller.md) reúne pruebas de cámara, contacto, UI táctil, reintentos y recuperación.
+
 - [Una ficha para dos jugadores](Practicas/Ficha.md) incluye un fallo reproducible, 2.616 órdenes de prueba con la solución y un proyecto Rojo con ensayos para Play y dos clientes.
 - [Herramientas para practicar](Herramientas.md) explica cuándo usar Rojo, Lune, TestEZ, StudioTestService y simulación de red.
 
