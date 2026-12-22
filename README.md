@@ -21,6 +21,11 @@ Abrí el proyecto en Codex. Si no aparecen las skills, reiniciá la sesión. Par
 
 Si todavía no tenés una escena, empezá por el [mercado y el herrero](Practicas/Guia.md). El [auditor](Practicas/AuditarMapa.luau) se usa en la barra de comandos de Studio sobre una selección. El [controlador visual](Practicas/GolpeVisual.luau) necesita un rig y una animación propia con el evento Impacto.
 
+## Laboratorio de práctica
+
+- [Una ficha para dos jugadores](Practicas/Ficha.md) incluye un fallo reproducible, 2.616 órdenes de prueba con la solución y un proyecto Rojo con ensayos para Play y dos clientes.
+- [Herramientas para practicar](Herramientas.md) explica cuándo usar Rojo, Lune, TestEZ, StudioTestService y simulación de red.
+
 ## Material para aprender y contrastar
 
 - [Siete conversaciones de desarrolladores](Opiniones.md) sobre Claude y Codex. Incluye una comparación para completar en tu proyecto.
@@ -37,6 +42,6 @@ node comprobar.cjs
 node Practicas/verificar.cjs
 ~~~
 
-El segundo comando también acepta la ruta de la carpeta de ejecutables como primer argumento. Crea un archivo temporal de prueba junto a los ejemplos y lo elimina al finalizar. Compila los dos ejemplos y ejercita seis escenarios de animación y un mapa simulado. Quedan para Studio la evaluación visual, la red y la física. La corrida inicial se hizo en Windows.
+El segundo comando también acepta la ruta de la carpeta de ejecutables como primer argumento. Crea un archivo temporal de prueba junto a los ejemplos y lo elimina al finalizar. Compila los ejemplos, ejercita seis escenarios de animación, un mapa simulado y la disputa por una ficha. Para probar la red y la física, seguí la guía del laboratorio. La corrida inicial se hizo en Windows.
 
 Podés usar y adaptar el material original de este repositorio en tus proyectos. Los contenidos externos pertenecen a sus respectivos autores. Proyecto comunitario independiente.

@@ -1,0 +1,80 @@
+{
+  "name": "LaboratorioFicha",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$className": "Workspace",
+      "Suelo": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            100,
+            1,
+            100
+          ],
+          "CFrame": [
+            0,
+            -0.5,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "Inicio": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            6,
+            1,
+            6
+          ],
+          "CFrame": [
+            0,
+            0.5,
+            15,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Ficha": {
+        "$path": "Ficha.luau"
+      },
+      "Laboratorio": {
+        "$path": "Laboratorio.server.luau"
+      },
+      "RedFicha": {
+        "$path": "RedFicha.server.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "RedCliente": {
+          "$path": "RedCliente.client.luau"
+        }
+      }
+    }
+  }
+}
