@@ -1,6 +1,6 @@
 # Roblox Studio Skills · en español
 
-[Manual portátil para otra conversación](Roblox-Codex.md) · [Visionado y tiempos](Visionado.md)
+[Manual portátil para otra conversación](Roblox-Codex.md) · [Bitácora para cada juego](Bitacora.md) · [Visionado y tiempos](Visionado.md)
 
 Seis skills para Codex que ayudan a diagnosticar problemas en juegos de Roblox. Incluye dos ejemplos en Luau, pruebas locales y una colección de consejos de la comunidad. Se puede leer sin instalar nada.
 

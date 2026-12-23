@@ -6,6 +6,21 @@ Edición 22 de diciembre de 2026. Este documento se puede adjuntar solo. El [rep
 
 > Leé este manual y aplicalo a mi proyecto de Roblox. Identificá primero el proyecto, el rig, la cámara y el dispositivo objetivo. Usá los hallazgos pertinentes y explicá qué decisión cambia gracias a ellos. Conservá el original. Si te pido una revisión, diagnosticá con la evidencia existente. Pedime permiso antes de iniciar una nueva práctica autónoma. Separá lo observado de las propuestas. Entregá los cambios, la comparación equivalente, los errores pendientes y el estado de guardado y publicación.
 
+## Registro obligatorio de cada juego
+
+Al iniciar o retomar cualquier juego de Roblox, identificá el proyecto y la versión. Leé su bitácora y los errores abiertos antes de editar. Usá el registro existente del proyecto o creá docs/Bitacora.md dentro de su carpeta autorizada, fuera de las rutas que se importan al juego. Si trabajás solo en Studio sin carpeta de proyecto, guardá la ficha en la base privada disponible. Si no podés escribir, entregá la entrada en el chat y aclaralo.
+
+Durante el trabajo anotá también los intentos fallidos. Antes de cerrar cada sesión, incluso si queda bloqueada, agregá una entrada fechada sin borrar el historial. Incluí lo siguiente.
+
+- Juego, versión, objetivo, decisiones y motivos, cambios por sistema, scripts, modelos, materiales, animaciones, interfaz, dependencias y ubicación de las fuentes editables pertinentes.
+- Por cada error, identificador estable, gravedad, pasos para reproducirlo, resultado esperado y real, mensaje depurado, evidencia y entorno. Separá causa confirmada de hipótesis. Anotá qué falló, solución aplicada, cómo revertirla y cómo detectar si vuelve.
+- Por cada prueba, versión exacta, tipo de prueba, dispositivo, jugadores, antes y después, resultado y límites. Si no se ejecutó, indicá «sin probar». Un arreglo queda «pendiente de verificar» hasta repetir el caso y comprobar el resultado.
+- Estado de edición, guardado y publicación por separado. Incluí pendientes, próxima acción y la lección que conviene reutilizar. Si no se observaron errores, indicá el alcance revisado.
+
+Actualizá también la base privada con una síntesis por juego y fecha, referencia a la bitácora, errores abiertos y aprendizajes transferibles. Si el proyecto se elimina, la síntesis debe conservar suficiente contexto para reproducir el problema. Evitá duplicar el registro cuando la ficha privada ya sea la bitácora. Si solo recibiste el manual, dejá esa síntesis en el proyecto para importarla después. En la entrega indicá dónde quedó registrada la sesión.
+
+Mantené los datos del juego y las notas del usuario fuera del paquete público. En proyectos públicos usá un registro privado para detalles internos. Omití credenciales y datos personales. La documentación no autoriza pruebas autónomas, publicación del juego ni subir bitácoras a GitHub.
+
 ## Orden de revisión
 
 - Si el jugador se pierde, buscá primero la última vista donde reconocía el destino. Si el golpe se pierde, compará la silueta sin efectos y la posición de la cámara. Si el botón responde pero el estado engaña, seguí una acción desde el pedido hasta la confirmación.
