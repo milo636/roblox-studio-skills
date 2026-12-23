@@ -1,6 +1,8 @@
 # Roblox Studio Skills · en español
 
-Cuatro skills para Codex que ayudan a diagnosticar problemas en juegos de Roblox. Incluye dos ejemplos en Luau, pruebas locales y una colección de consejos de la comunidad. Se puede leer sin instalar nada.
+[Manual portátil para otra conversación](Roblox-Codex.md) · [Visionado y tiempos](Visionado.md)
+
+Seis skills para Codex que ayudan a diagnosticar problemas en juegos de Roblox. Incluye dos ejemplos en Luau, pruebas locales y una colección de consejos de la comunidad. Se puede leer sin instalar nada.
 
 | Si te pasa esto | Usá esta skill | Qué debería entregar |
 |---|---|---|
@@ -8,6 +10,8 @@ Cuatro skills para Codex que ayudan a diagnosticar problemas en juegos de Roblox
 | Los jugadores se pierden aunque el plano se entiende desde arriba | [roblox-lectura-mapa](skills/roblox-lectura-mapa/SKILL.md) | Diagnóstico por cruce y comparación de dos recorridos |
 | Al viajar a una zona lejana el avatar cae al vacío | [roblox-llegada-streaming](skills/roblox-llegada-streaming/SKILL.md) | Diferencias entre servidor y cliente al llegar |
 | Studio figura conectado pero el asistente no ve los cambios | [roblox-verificar-mcp](skills/roblox-verificar-mcp/SKILL.md) | Última comprobación que funcionó y siguiente paso |
+| Una estructura parece plana o la iluminación confunde materiales | [roblox-materiales](skills/roblox-materiales/SKILL.md) | Revisión de juntas, luz y escala desde tres distancias |
+| La cámara pierde el golpe o no devuelve el control | [roblox-cinematica](skills/roblox-cinematica/SKILL.md) | Planos, apoyos, contacto y salidas |
 
 ## Instalación opcional
 

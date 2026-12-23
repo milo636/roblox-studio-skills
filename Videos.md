@@ -1,5 +1,7 @@
 # Videoteca de Roblox Studio
 
+**Segunda revisión** · [Muestras visuales, tiempos y límites](Visionado.md). Las descripciones que siguen corresponden al relevamiento inicial.
+
 Para preparar una cinemática, empezá por 01, 02 y el video de MrWonderHow. Para un mapa, mirá 11, 12 y el experimento de Codi. Para entender qué aporta un baúl, compará 17 y 18 con una prueba propia.
 
 **Alcance de la revisión.** TikTok bloqueó el acceso directo del buscador. Reconstruí los enlaces con el usuario y el ID de cada publicación a partir de Urlebird y Tikwm. El enlace «ficha» lleva a la fuente que permitió identificarla. Revisé títulos y descripciones disponibles, sin reproducir los videos ni descargar paquetes. Las afirmaciones provienen de sus autores. Las prácticas son propuestas propias, pendientes de prueba. En esta tanda los dos ejemplos explícitos de Codex están en YouTube. Ver también [TikTok](TikTok.md) para las menciones directas en la plataforma.

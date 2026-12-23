@@ -1,5 +1,7 @@
 # TikTok · selección directa
 
+**Segunda revisión** · [Muestras visuales, tiempos y límites](Visionado.md). Las descripciones que siguen corresponden al relevamiento inicial.
+
 Complemento de [Videos](Videos.md). Enlaces individuales obtenidos de tarjetas públicas de TikTok en [mapas](https://www.tiktok.com/q/discover-past/how-to-make-claude-build-maps-for-roblox), [animación](https://www.tiktok.com/discover/how-to-make-claude-make-animations-on-roblox-studio) y [Codex](https://www.tiktok.com/discover/codex-roblox-studio-prompt-for-map). Se revisaron las descripciones y etiquetas. No se reprodujeron los clips. Las pruebas son ideas propias. Una etiqueta no acredita qué parte hizo la IA.
 
 | Publicación | Tema declarado o indicado | Prueba que vale la pena hacer |
