@@ -51,3 +51,5 @@ node Practicas/verificar.cjs
 El segundo comando también acepta la ruta de la carpeta de ejecutables como primer argumento. Crea un archivo temporal de prueba junto a los ejemplos y lo elimina al finalizar. Compila los ejemplos, ejercita seis escenarios de animación, un mapa simulado y la disputa por una ficha. Para probar la red y la física, seguí la guía del laboratorio. La corrida inicial se hizo en Windows.
 
 Podés usar y adaptar el material original de este repositorio en tus proyectos. Los contenidos externos pertenecen a sus respectivos autores. Proyecto comunitario independiente.
+
+- [Dos golpes que terminan en distinto orden](Practicas/Respuestas.md) incluye una simulación de 96 casos con Node para detectar recompensas duplicadas y retrocesos del contador.

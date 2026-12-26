@@ -14,3 +14,6 @@ Reconstruí una ejecución completa antes de cambiar tiempos. Identificá el rig
 5. Probar sin efectos, con efectos, con cancelación antes y después, al reemplazar el rig y con un observador. Informar cantidad de señales y consecuencias por acción. Retirar el instrumental temporal.
 
 [Reporte de callbacks acumulados](https://devforum.roblox.com/t/animation-markers-being-repeated/737451) · [API de AnimationTrack](https://create.roblox.com/docs/reference/engine/classes/AnimationTrack)
+
+## Acciones solapadas
+Si hay dos confirmaciones pendientes, comparar los órdenes AB y BA. Contar efectos por sesión, acción y blanco. Verificar por separado la revisión del contador. Una instantánea vieja no debe rebajar el progreso ni cancelar por sí sola una señal individual pendiente. Evitar reutilizar la pista anterior para emitir esa señal. Si el blanco desapareció, no reasignar el destello al siguiente. En el repositorio completo consultar Practicas/Respuestas.md.
