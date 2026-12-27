@@ -20,3 +20,6 @@ Si hay dos confirmaciones pendientes, comparar los órdenes AB y BA. Contar efec
 
 ## Si falta la confirmación
 Registrar por separado intención, envíos, avances concedidos y avisos visibles. Comparar pérdida de solicitud y pérdida de respuesta. Mantener el ID por intención en los reintentos y mostrar el premio una sola vez. Si vence el plazo sin evidencia, indicar «Sin confirmar» y planificar reconciliación. En el repositorio completo consultar Practicas/Reintento.md.
+
+## Recuperar el historial
+Distinguir un aviso en vivo de una consulta histórica. Probar ganar y gastar una unidad mientras falta la primera respuesta. Registrar estados intermedios y contar pulsos por acción. Un recibo histórico puede completar información pendiente sin disparar efectos. Si solo se sabe el total, mantener la acción sin confirmar. Ver Practicas/Saldo.md en la edición completa.

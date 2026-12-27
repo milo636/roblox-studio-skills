@@ -55,3 +55,5 @@ Podés usar y adaptar el material original de este repositorio en tus proyectos.
 - [Dos golpes que terminan en distinto orden](Practicas/Respuestas.md) incluye una simulación de 96 casos con Node para detectar recompensas duplicadas y retrocesos del contador.
 
 - [Una pulsación y dos envíos](Practicas/Reintento.md) compara 36 casos de espera, reintento y estado incierto.
+
+- [Saldo al reconectar](Practicas/Saldo.md) cubre 60 combinaciones en las que dos acciones pueden compensarse.
