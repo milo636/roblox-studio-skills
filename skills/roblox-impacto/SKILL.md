@@ -17,3 +17,6 @@ Reconstruí una ejecución completa antes de cambiar tiempos. Identificá el rig
 
 ## Acciones solapadas
 Si hay dos confirmaciones pendientes, comparar los órdenes AB y BA. Contar efectos por sesión, acción y blanco. Verificar por separado la revisión del contador. Una instantánea vieja no debe rebajar el progreso ni cancelar por sí sola una señal individual pendiente. Evitar reutilizar la pista anterior para emitir esa señal. Si el blanco desapareció, no reasignar el destello al siguiente. En el repositorio completo consultar Practicas/Respuestas.md.
+
+## Si falta la confirmación
+Registrar por separado intención, envíos, avances concedidos y avisos visibles. Comparar pérdida de solicitud y pérdida de respuesta. Mantener el ID por intención en los reintentos y mostrar el premio una sola vez. Si vence el plazo sin evidencia, indicar «Sin confirmar» y planificar reconciliación. En el repositorio completo consultar Practicas/Reintento.md.
