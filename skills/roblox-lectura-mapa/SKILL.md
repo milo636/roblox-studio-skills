@@ -16,3 +16,6 @@ Definí origen, destino y acción al llegar. En exploración deliberadamente amb
 Entregá una tabla por cruce con captura, fallo, ajuste y resultado. Separá fidelidad del modelo fuente, legibilidad en Play y coste medido.
 
 [Zomebody sobre hitos y distancias](https://devforum.roblox.com/t/what-does-it-take-to-make-a-good-fps-map/281578/2) · [Pruebas de Studio](https://create.roblox.com/docs/studio/testing-modes)
+
+## Si la interfaz oculta el destino
+Comparar la misma vista con y sin interfaz. Proteger por separado el hito de orientación y el punto de interacción. Medir texto ampliado, salto, movimiento y los cambios entre anchos consecutivos alrededor de cada redistribución. Repetir después de abreviar una acción, manteniendo visible su estado. En la edición completa consultar Practicas/Panel.md.

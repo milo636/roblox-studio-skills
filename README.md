@@ -57,3 +57,5 @@ Podés usar y adaptar el material original de este repositorio en tus proyectos.
 - [Una pulsación y dos envíos](Practicas/Reintento.md) compara 36 casos de espera, reintento y estado incierto.
 
 - [Saldo al reconectar](Practicas/Saldo.md) cubre 60 combinaciones en las que dos acciones pueden compensarse.
+
+- [Interfaz adaptable y controles táctiles](Practicas/Panel.md) compara tamaños de texto y detecta saltos del botón al cambiar el ancho.
