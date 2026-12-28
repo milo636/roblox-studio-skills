@@ -19,3 +19,6 @@ Entregá una tabla por cruce con captura, fallo, ajuste y resultado. Separá fid
 
 ## Si la interfaz oculta el destino
 Comparar la misma vista con y sin interfaz. Proteger por separado el hito de orientación y el punto de interacción. Medir texto ampliado, salto, movimiento y los cambios entre anchos consecutivos alrededor de cada redistribución. Repetir después de abreviar una acción, manteniendo visible su estado. En la edición completa consultar Practicas/Panel.md.
+
+## Al mover la cámara
+Comparar vistas independientes con una secuencia de desplazamiento continuo. Contar cuántas veces cambia de lado o formato la tarjeta. Conservar la posición anterior si aún deja libres hito, zona de acción y controles. Si cambia una etiqueta entre pulsar y soltar, verificar que el jugador no active involuntariamente otra acción. Ver Practicas/Hito.md en la edición completa.
