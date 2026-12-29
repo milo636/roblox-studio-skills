@@ -20,3 +20,6 @@ Fuentes técnicas de Roblox sobre [materiales](https://create.roblox.com/docs/pa
 
 ## Cuando un emblema metálico se pierde sobre su placa
 Separá la inspección geométrica de la comparación de acabados. Mirá de cerca los encuentros entre mango, cabeza y remaches. Si dos caras coinciden, revisá su profundidad antes de tocar la luz. Comprobá también el apoyo entre arco y jambas. Fijá la cámara, las luces y el metal del símbolo. Variá solo la placa de fondo entre tomas equivalentes. Compará con luz principal neutra y cálida, tanto de cerca como al tamaño de lectura. Una medida de contraste por muestras complementa la revisión de silueta. No acredita reconocimiento por jugadores. Ver Practicas/Portico.md en el paquete completo.
+
+## Cuando un poste corta la silueta
+Barré ambos lados y dos alturas de cámara. Medí por separado los rasgos que permiten identificar el lugar. Verificá la identidad de la primera pieza alcanzada en cada muestra. Otro adorno del mismo metal puede inflar el resultado. Conservá un caso con centro visible y un rasgo oculto. Al desplazar los postes, revisá también el apoyo y el tramo libre del dintel. Ver Practicas/Alero.md en el paquete completo.
