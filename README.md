@@ -61,3 +61,5 @@ Podés usar y adaptar el material original de este repositorio en tus proyectos.
 - [Interfaz adaptable y controles táctiles](Practicas/Panel.md) compara tamaños de texto y detecta saltos del botón al cambiar el ancho.
 
 - [Emblema y controles híbridos](Practicas/Hito.md) simula cambios de cámara y cambio de intención durante una pulsación.
+
+- [Materiales de un pórtico](Practicas/Portico.md) incluye un generador tridimensional de Blender y mediciones de contraste para dos acabados, tres escalas y dos luces.
