@@ -26,3 +26,6 @@ Distinguir un aviso en vivo de una consulta histórica. Probar ganar y gastar un
 
 ## Golpes que atraviesan obstáculos
 Separá la vista de cámara del recorrido de la herramienta. Revisá solapamiento inicial, roces, dos obstáculos en orden inverso y cancelación en el límite. Variá el desfase del primer cuadro además de la frecuencia. Comprobá dónde se detiene la pose y cuántos pulsos de éxito se emiten. En el paquete completo, Practicas/Arco.md cubre un pivote fijo y discos en un plano.
+
+## Pies plantados y recuperación
+Compará los tobillos contra marcas del suelo durante toda la acción. Si se pierde el alcance al fijarlos, ajustá la pelvis o planificá un paso antes de estirar una pierna. Revisá la dirección de la rodilla, separá el puño libre de la cadera y compará la guardia final con la inicial sin partículas. En Practicas/Apoyo.md se prueba el caso plano.
