@@ -63,3 +63,5 @@ Podés usar y adaptar el material original de este repositorio en tus proyectos.
 - [Emblema y controles híbridos](Practicas/Hito.md) simula cambios de cámara y cambio de intención durante una pulsación.
 
 - [Materiales de un pórtico](Practicas/Portico.md) incluye un generador tridimensional de Blender y mediciones de contraste para dos acabados, tres escalas y dos luces.
+
+[Práctica de contacto en arco](Practicas/Arco.md) · Compará la línea de cámara, el muestreo por cuadro y el primer obstáculo de un golpe.

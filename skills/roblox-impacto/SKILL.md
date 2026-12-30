@@ -23,3 +23,6 @@ Registrar por separado intención, envíos, avances concedidos y avisos visibles
 
 ## Recuperar el historial
 Distinguir un aviso en vivo de una consulta histórica. Probar ganar y gastar una unidad mientras falta la primera respuesta. Registrar estados intermedios y contar pulsos por acción. Un recibo histórico puede completar información pendiente sin disparar efectos. Si solo se sabe el total, mantener la acción sin confirmar. Ver Practicas/Saldo.md en la edición completa.
+
+## Golpes que atraviesan obstáculos
+Separá la vista de cámara del recorrido de la herramienta. Revisá solapamiento inicial, roces, dos obstáculos en orden inverso y cancelación en el límite. Variá el desfase del primer cuadro además de la frecuencia. Comprobá dónde se detiene la pose y cuántos pulsos de éxito se emiten. En el paquete completo, Practicas/Arco.md cubre un pivote fijo y discos en un plano.
