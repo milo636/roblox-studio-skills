@@ -29,3 +29,6 @@ Separá la vista de cámara del recorrido de la herramienta. Revisá solapamient
 
 ## Pies plantados y recuperación
 Compará los tobillos contra marcas del suelo durante toda la acción. Si se pierde el alcance al fijarlos, ajustá la pelvis o planificá un paso antes de estirar una pierna. Revisá la dirección de la rodilla, separá el puño libre de la cadera y compará la guardia final con la inicial sin partículas. En Practicas/Apoyo.md se prueba el caso plano.
+
+## Al cancelar cerca del contacto
+Compará por separado posición, velocidad y eventos. Invalidá las marcas pendientes al cancelar. Probá una marca duplicada y cancelaciones un milisegundo antes, durante y después. Revisá a escala de juego si un frenado correcto parece impacto. En Practicas/Freno.md hay un ensayo con un gesto aislado.

@@ -21,8 +21,8 @@ function junta(a,b,l,signo){
  return [(a[0]+b[0])/2-(b[1]-a[1])*h/d,(a[1]+b[1])/2+(b[0]-a[0])*h/d]
 }
 const apoyos=[[-.32,.08],[.32,.08]]
-function pose(t,modo,avance){
- const valor=(a,b,c)=>curva(t,[[0,a],[.32,b],[.5,c],[.59,c],[1.06,a]])
+function pose(t,modo,avance,retorno=0){
+ const valor=(a,b,c)=>a+(1-retorno)*(curva(t,[[0,a],[.32,b],[.5,c],[.59,c],[1.06,a]])-a)
  const y=valor(.89,.94,.79), pedido=valor(0,-.09,avance)
  const limite=Math.sqrt(.97**2-(y-.08)**2)-.32
  const x=modo==='ajuste'?Math.min(limite,Math.max(-limite,pedido)):pedido
@@ -59,6 +59,8 @@ function prueba(modo,avance,fps,fase){
  }
  return 'ok'
 }
+module.exports={pose,dist}
+if(require.main===module){
 assert.throws(()=>junta([0,0],[0,0],1,1))
 const resumen=[]
 for(const modo of ['arrastre','fijo','ajuste'])for(const avance of [.18,.34,.49]){
@@ -74,4 +76,5 @@ for(const modo of ['arrastre','fijo','ajuste'])for(const avance of [.18,.34,.49]
 if(process.argv[2]){
  const series=['arrastre','ajuste'].map(m=>Array.from({length:107},(_,i)=>pose(i/100,m,.49)))
  require('node:fs').writeFileSync(process.argv[2],JSON.stringify({resumen,series}),{flag:'wx'})
+}
 }
