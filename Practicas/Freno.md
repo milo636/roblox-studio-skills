@@ -32,3 +32,5 @@ A 0,499 s la distancia mínima muestreada fue de unas 0,000032 unidades en la va
 [AnimationTrack](https://create.roblox.com/docs/reference/engine/classes/AnimationTrack) y [eventos de animación](https://create.roblox.com/docs/es-es/animation/events) describen el desvanecimiento y los marcadores. La [explicación de Ended en DevForum](https://devforum.roblox.com/t/new-event-animationtrackended/2067455) distingue iniciar la detención de dejar de influir en la pose. Invalidar la acción al cancelarla y reservar Ended para la limpieza visual. Una marca no acredita por sí sola que hubo daño.
 
 En [Reddit](https://www.reddit.com/r/robloxgamedev/comments/1kkc57v) se discute si trabajar la recuperación cuando otro golpe suele taparla. Probar también la interrupción aislada. La [documentación de transiciones de Epic](https://dev.epicgames.com/documentation/en-us/unreal-engine/animation-blueprint-blend-nodes-in-unreal-engine) motivó medir la velocidad que trae el gesto. Aquí se aplica una curva propia sobre el tiempo de la pose.
+
+Continuar con [efectos de ataques consecutivos](Senales.md) para detectar limpiezas tardías.

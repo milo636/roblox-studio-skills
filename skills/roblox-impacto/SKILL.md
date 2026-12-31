@@ -32,3 +32,6 @@ Compará los tobillos contra marcas del suelo durante toda la acción. Si se pie
 
 ## Al cancelar cerca del contacto
 Compará por separado posición, velocidad y eventos. Invalidá las marcas pendientes al cancelar. Probá una marca duplicada y cancelaciones un milisegundo antes, durante y después. Revisá a escala de juego si un frenado correcto parece impacto. En Practicas/Freno.md hay un ensayo con un gesto aislado.
+
+## Si un efecto desaparece demasiado pronto
+Simulá una limpieza del primer ataque durante el segundo. Comprobá a qué acción pertenece el efecto antes de borrarlo. Medí su duración visible además del número de emisiones. Compará cancelación e impacto en gris, sin partículas y con la cámara fija. Ver Practicas/Senales.md en la edición completa.
