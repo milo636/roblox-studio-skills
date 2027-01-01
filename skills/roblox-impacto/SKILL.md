@@ -38,3 +38,6 @@ Simulá una limpieza del primer ataque durante el segundo. Comprobá a qué acci
 
 ## Al volver a cámara
 Guardá la hora del golpe por separado del emisor. Compará una toma continua con un regreso antes, justo al vencer y después del efecto. Revisá tanto la fase de la ráfaga como su desaparición. Separá oclusión, cambio de plano y descarga. Ver Practicas/Regreso.md en el paquete completo.
+
+## Si el blanco cambia mientras llega la confirmación
+Separá una descarga temporal de un reemplazo real. Si cada objeto reinicia su contador, compará secuencias dentro de la misma generación. Revisá los efectos ajenos y los válidos que desaparecen por error. Probá una entrega tardía del blanco anterior cuando el nuevo ya muestra su primer golpe. Ver Practicas/Relevo.md en el paquete completo.

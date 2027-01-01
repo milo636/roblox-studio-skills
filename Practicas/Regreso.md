@@ -30,3 +30,5 @@ La tabla cuenta casos con al menos un cuadro erróneo. Las tres causas producen 
 La [transmisión de instancias](https://create.roblox.com/docs/es-es/workspace/streaming) puede cambiar qué objetos existen localmente. La referencia de [Workspace](https://create.roblox.com/docs/reference/engine/classes/Workspace#GetServerTimeNow) permite estudiar un reloj compartido estimado. Consultar [ParticleEmitter](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter) para diferenciar emitir partículas de limpiar las existentes.
 
 En [DevForum](https://devforum.roblox.com/t/particle-simulation-resets-when-an-emitter-goes-out-of-view/3550728) se documentó la posibilidad de reinicio al perder de vista el emisor. En [Reddit](https://www.reddit.com/r/robloxgamedev/comments/1femsvt) se describe desaparición con la distancia. Probar distancia y giro por separado antes de atribuir el problema a una sola causa. Esta práctica se concentra en el regreso y no determina umbrales de distancia.
+
+Continuar con [dos golpes y un yunque de reemplazo](Relevo.md) para probar entregas fuera de orden.
