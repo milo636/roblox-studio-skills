@@ -35,3 +35,6 @@ Compará por separado posición, velocidad y eventos. Invalidá las marcas pendi
 
 ## Si un efecto desaparece demasiado pronto
 Simulá una limpieza del primer ataque durante el segundo. Comprobá a qué acción pertenece el efecto antes de borrarlo. Medí su duración visible además del número de emisiones. Compará cancelación e impacto en gris, sin partículas y con la cámara fija. Ver Practicas/Senales.md en la edición completa.
+
+## Al volver a cámara
+Guardá la hora del golpe por separado del emisor. Compará una toma continua con un regreso antes, justo al vencer y después del efecto. Revisá tanto la fase de la ráfaga como su desaparición. Separá oclusión, cambio de plano y descarga. Ver Practicas/Regreso.md en el paquete completo.
