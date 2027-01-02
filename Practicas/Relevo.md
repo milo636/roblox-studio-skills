@@ -37,3 +37,5 @@ Las columnas pueden superponerse. Los casos son sintéticos y no estiman la frec
 [Creator Hub en español](https://create.roblox.com/docs/es-es/scripting/events/remote) explica los límites de replicación de los argumentos. El [anuncio de UnreliableRemoteEvent](https://devforum.roblox.com/t/introducing-unreliableremoteevents/2724155) explica la ausencia de garantía de orden. Aquí se simulan pérdidas y desorden de mensajes visuales. Los duplicados son una prueba de aplicación, sin atribuirlos al transporte.
 
 Un [caso en Reddit](https://www.reddit.com/r/robloxgamedev/comments/18rzpi6) describe una pieza recibida como nil. La [discusión sobre descarga temporal](https://devforum.roblox.com/t/what-happens-to-objects-that-are-streamed-out-streamingenabled/2527597) y la [guía de transmisión de instancias](https://create.roblox.com/docs/es-es/workspace/streaming) motivan separar ausencia local y reemplazo real.
+
+Continuar con [calor y chispas simultáneos](Capas.md) para probar duraciones desiguales.

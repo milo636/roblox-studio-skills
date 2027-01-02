@@ -41,3 +41,6 @@ Guardá la hora del golpe por separado del emisor. Compará una toma continua co
 
 ## Si el blanco cambia mientras llega la confirmación
 Separá una descarga temporal de un reemplazo real. Si cada objeto reinicia su contador, compará secuencias dentro de la misma generación. Revisá los efectos ajenos y los válidos que desaparecen por error. Probá una entrega tardía del blanco anterior cuando el nuevo ya muestra su primer golpe. Ver Practicas/Relevo.md en el paquete completo.
+
+## Si reaparece una capa sustituida
+Separá el efecto activo de la última secuencia aceptada por objeto y tipo. Probá una copia tardía del efecto largo después de vencer su sustituto breve. Comprobá también que las chispas no apaguen el calor y que el historial se libere cuando resulte seguro. Ver Practicas/Capas.md en el paquete completo.
